@@ -1,5 +1,5 @@
 
-# Hi, I'm Akash Parmar 👋
+# Hi, I'm Akash👋
 
 🚀 Front-End Developer | JavaScript · React.js · TypeScript · Node.js  
 🔍 Former QA Engineer turned Developer — I build apps with quality baked in from day one.  
