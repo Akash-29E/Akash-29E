@@ -101,7 +101,3 @@ My personal developer portfolio showcasing my projects, skills, and professional
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/parmar-akash/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://akashparmar.me)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mail@akashparmar.me)
-
----
-
-> *"Quality is never an accident; it is always the result of intelligent effort."* — John Ruskin
